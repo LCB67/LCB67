@@ -1,26 +1,22 @@
-<hr>
+---
 
-[<img width="361" height="361" align="left" alt="animated" src="https://github.com/LCB67/LCB67/blob/main/image0.gif?raw=true" />](https://youtu.be/7-2PUEl-7a4?si=WV8KzexgrDmKu0fy)
+<div align="center">
+ 
+<img width="400" alt="image" src="https://64.media.tumblr.com/48c9f0c7c06e62501100b7fa847df109/58251949f6766bbf-bc/s1280x1920/87b72b25525a53d5d34182e9d1d9dc0895db258d.gifv" />
 
 
-</br> </br>
+[basic dni criteria](https://dni-criteria.carrd.co/)
 
-
-[basic dni criteria](https://dni-criteria.carrd.co/) ok ,,
-
-</br> </br>
+</br>
 
 [atabook](https://urapocere.atabook.org)
 
-</br> </br>
+</br>
 
 [carrd](https://remainoneself.carrd.co/)
 
-</br>
-</br> 
-</br> 
- 
- <hr>
- 
-<img width="90" height="30" alt="image" src="https://github.com/LCB67/LCB67/blob/main/The_Ring_Pointillist_Student_Yi_Sang_Idle_Animation.gif?raw=true" /> [[el papá de haru sugino limbus]](https://github.com/rolzach) te ofreces para enfriarselas y te la enfrian por el culo
+<img width="200" alt="image" src="https://64.media.tumblr.com/63b83445c3aeb81b01c1052456c08bde/58251949f6766bbf-1d/s1280x1920/68ac40588a2526524f778fcdb9b11e4f20fc18d7.gifv" />
 
+---
+	
+<img width="35" alt="image" src="https://github.com/user-attachments/assets/8b7d8e45-9db0-4ea2-b767-6923c06e09d2" /> [[la de smash bros]](https://github.com/rolzach) me rei. fuerte te voy. aasesinar Assassins
