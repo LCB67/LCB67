@@ -1,5 +1,3 @@
----
-
 <div align="center">
  
 <img width="400" alt="image" src="https://64.media.tumblr.com/48c9f0c7c06e62501100b7fa847df109/58251949f6766bbf-bc/s1280x1920/87b72b25525a53d5d34182e9d1d9dc0895db258d.gifv" />
